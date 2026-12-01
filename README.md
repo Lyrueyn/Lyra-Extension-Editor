@@ -14,3 +14,7 @@
 ## 1.1.1
 
 - HTML 编辑器缓存 301。
+
+## License
+
+GPL-3.0-only。完整许可证见 [LICENSE](LICENSE)。
